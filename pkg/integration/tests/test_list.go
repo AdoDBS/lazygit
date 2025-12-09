@@ -184,6 +184,7 @@ var tests = []*components.IntegrationTest{
 	custom_commands.ShowOutputInPanel,
 	custom_commands.SuggestionsCommand,
 	custom_commands.SuggestionsPreset,
+	custom_commands.Keybindings,
 	demo.AmendOldCommit,
 	demo.Bisect,
 	demo.CherryPick,
